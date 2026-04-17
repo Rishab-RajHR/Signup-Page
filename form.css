@@ -104,3 +104,37 @@ button {
     transition: transform 80ms ease-in;
     cursor: pointer;
 }
+
+button:active{
+    transform: scale(0.90);
+}
+
+button:hover{
+    background: #fff;
+    color: #2b3499;
+}
+
+#signUp, #logIN{
+     background-color: transparent;
+     border: 2px solid #fff;
+}
+
+.container.right-panel-active .login{
+     tranform: translateX(100%);
+}
+
+.container.right-panel-active .sign-up{
+     tranform: translateX(100%);
+     opacity: 1;
+     z-index: 5;
+}
+
+.overlay-container{
+     position: absolute;
+     top: 0;
+     left: 50%;
+     width: 50%;
+     height: 100%;
+     overflow: hidden:
+     transition: transform 0.5s ease-in-out;
+}
